@@ -1,0 +1,7 @@
+data/
+outputs/
+*.npy
+*.jsonl
+__pycache__/
+*.pyc
+.env
