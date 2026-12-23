@@ -3,7 +3,7 @@
 Code for the WSDM 2027 short paper
 
 > **Beyond the Prompt: Anchoring Frozen LLMs with Mobility Statistics for Next POI Recommendation**
-> Soyeon Lee and Minhyeok Lee
+> Minhyeok Lee
 
 A zero-shot LLM can only name places that appear in its prompt, yet more than one
 third of next visits on NYC, TKY and CA go to places that the prompt never shows.
@@ -167,7 +167,7 @@ scripts/              data preparation, candidates, LLM queries, fusion, evaluat
 ```bibtex
 @inproceedings{lee2027anchor,
   title     = {Beyond the Prompt: Anchoring Frozen {LLMs} with Mobility Statistics for Next {POI} Recommendation},
-  author    = {Lee, Soyeon and Lee, Minhyeok},
+  author    = {Lee, Minhyeok},
   booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM '27)},
   year      = {2027}
 }
